@@ -9,6 +9,7 @@ A Flutter project implementing a login flow with GetX for state management and a
 - **Model layer** — `UserModel` for JSON serialization/deserialization
 
 ## Architecture
+```
 lib/
 ├── models/  data models (UserModel)
 ├── data/  network layer, exceptions, response wrappers
@@ -16,6 +17,7 @@ lib/
 ├── viewmodels/  GetX controllers + services
 ├── view/  UI screens
 └── res/  routes, localization, app constants
+```
 
 ## Getting Started
 ```bash
