@@ -10,12 +10,12 @@ A Flutter project implementing a login flow with GetX for state management and a
 
 ## Architecture
 lib/
-├── models/ # data models (UserModel)
-├── data/ # network layer, exceptions, response wrappers
-├── repository/ # mediates between controllers and the network layer
-├── viewmodels/ # GetX controllers + services
-├── view/ # UI screens
-└── res/ # routes, localization, app constants
+├── models/  data models (UserModel)
+├── data/  network layer, exceptions, response wrappers
+├── repository/  mediates between controllers and the network layer
+├── viewmodels/  GetX controllers + services
+├── view/  UI screens
+└── res/  routes, localization, app constants
 
 ## Getting Started
 ```bash
