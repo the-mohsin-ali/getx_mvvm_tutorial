@@ -1,16 +1,27 @@
-# getx_mvvm_project
+# GetX MVVM Tutorial
 
-A new Flutter project.
+A Flutter project implementing a login flow with GetX for state management and a layered architecture separating UI, business logic, and networking.
+
+## What it demonstrates
+- **Repository pattern** — `LoginRepository` sits between the UI and the network layer, keeping API calls out of the controller
+- **Network layer** — `NetworkApiServices` wraps the `http` package with timeout handling and custom exceptions for connection/timeout errors
+- **GetX state management** — `LoginViewController` manages reactive form state and loading state during the API call
+- **Model layer** — `UserModel` for JSON serialization/deserialization
+
+## Architecture
+lib/
+├── models/ # data models (UserModel)
+├── data/ # network layer, exceptions, response wrappers
+├── repository/ # mediates between controllers and the network layer
+├── viewmodels/ # GetX controllers + services
+├── view/ # UI screens
+└── res/ # routes, localization, app constants
 
 ## Getting Started
+```bash
+flutter pub get
+flutter run
+```
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notes
+This was one of my first attempts at MVVM + GetX, built to learn the pattern. Dependency injection isn't fully wired in yet (dependencies are currently instantiated directly rather than via GetX bindings) — a planned next step if I revisit this.
